@@ -1,0 +1,243 @@
+/* ===== GENERAL ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f9f9fb;
+    color: #333;
+    overflow-x: hidden;
+}
+
+header {
+    background: linear-gradient(90deg, #6ec1e4, #7dd87d);
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+nav a:hover {
+    color: #333;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 0.3rem 0.8rem;
+    border-radius: 8px;
+}
+
+main {
+    padding: 2rem;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+.home-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.home-grid div {
+    background: #fff;
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, background 0.3s ease;
+    cursor: pointer;
+    width: 220px;
+}
+
+.home-grid div:hover {
+    transform: scale(1.05);
+    background: #e8f6ff;
+}
+
+.role-circles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.role {
+    background: #7dd87d;
+    color: white;
+    border-radius: 50%;
+    width: 130px;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.role:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(125, 216, 125, 0.5);
+}
+
+.back-btn {
+    display: block;
+    margin: 1.5rem auto;
+    padding: 0.6rem 1.5rem;
+    background: #ff7f50;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    text-align: center;
+    width: 120px;
+    text-decoration: none;
+}
+
+.back-btn:hover {
+    background: #e06a3b;
+}
+
+.advice {
+    background: #fffbe6;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.advice h2 {
+    margin-bottom: 1rem;
+    color: #ff7f50;
+}
+
+footer {
+    background: #eaeaea;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+/* ===== POPUP ===== */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup-content {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 800px;
+    position: relative;
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+/* ===== FLOWER SHAPE SKILL BUTTON ===== */
+.skill-flower {
+    display: inline-block;
+    background: #ffcc70;
+    color: #333;
+    padding: 1rem 1.5rem;
+    border-radius: 50%;
+    margin: 1rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-flower:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 20px rgba(255, 204, 112, 0.6);
+}
+
+/* ===== AI PROGRESS BARS ===== */
+.skill-progress {
+    margin-top: 2rem;
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+.skill {
+    margin-bottom: 1.2rem;
+}
+
+.skill h3 {
+    margin-bottom: 0.3rem;
+    color: #444;
+}
+
+.progress-bar {
+    background: #e0e0e0;
+    border-radius: 20px;
+    height: 18px;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.progress {
+    background: linear-gradient(90deg, #6ec1e4, #7dd87d);
+    height: 100%;
+    border-radius: 20px;
+    transition: width 1s ease-in-out;
+}
+
+.skill p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 0.2rem;
+    text-align: right;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

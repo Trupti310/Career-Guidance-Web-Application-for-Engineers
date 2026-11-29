@@ -1,0 +1,39 @@
+{
+    "CSE": {
+        "roles": [
+            "Software Developer",
+            "Data Scientist",
+            "ML Engineer"
+        ],
+        "skills": [
+            {
+                "name": "C++",
+                "level": "Beginner"
+            },
+            {
+                "name": "Data Structures",
+                "level": "Intermediate"
+            },
+            {
+                "name": "Machine Learning",
+                "level": "Expert"
+            }
+        ]
+    },
+    "ECE": {
+        "roles": [
+            "Embedded Engineer",
+            "Network Engineer"
+        ],
+        "skills": [
+            {
+                "name": "Electronics Basics",
+                "level": "Beginner"
+            },
+            {
+                "name": "VLSI",
+                "level": "Intermediate"
+            }
+        ]
+    }
+}
